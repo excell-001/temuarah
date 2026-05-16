@@ -1,0 +1,383 @@
+[
+  {
+    "id": 1,
+    "text": "Jika kamu diberi waktu luang 1 minggu penuh, maka kamu lebih cenderung…",
+    "options": [
+      {"label":"A","text":"Mencari ide bisnis atau cara menghasilkan uang","type":"A"},
+      {"label":"B","text":"Menganalisis sesuatu yang menarik (data, tren, fenomena)","type":"B"},
+      {"label":"C","text":"Membuat sesuatu yang kreatif (desain, konten, karya)","type":"C"},
+      {"label":"D","text":"Membantu orang lain atau ikut kegiatan sosial","type":"D"},
+      {"label":"E","text":"Membangun atau memperbaiki sesuatu (coding, sistem, alat)","type":"E"},
+      {"label":"F","text":"Mengatur rencana kegiatan atau membuat sistem kerja","type":"F"}
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Jika kamu bekerja dalam sebuah tim, maka kamu biasanya…",
+    "options": [
+      {"label":"A","text":"Fokus pada peluang dan hasil (profit/impact)","type":"A"},
+      {"label":"B","text":"Fokus pada analisis dan strategi berbasis data","type":"B"},
+      {"label":"C","text":"Fokus pada ide kreatif dan tampilan","type":"C"},
+      {"label":"D","text":"Fokus menjaga hubungan antar anggota","type":"D"},
+      {"label":"E","text":"Fokus pada eksekusi teknis","type":"E"},
+      {"label":"F","text":"Fokus mengatur alur kerja dan koordinasi","type":"F"}
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Jika kamu menghadapi masalah, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Melihat peluang di balik masalah tersebut","type":"A"},
+      {"label":"B","text":"Menganalisis penyebab secara logis","type":"B"},
+      {"label":"C","text":"Mencari solusi kreatif yang unik","type":"C"},
+      {"label":"D","text":"Memikirkan dampaknya ke orang lain","type":"D"},
+      {"label":"E","text":"Langsung mencoba memperbaiki secara teknis","type":"E"},
+      {"label":"F","text":"Menyusun langkah penyelesaian yang sistematis","type":"F"}
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Jika kamu sukses di masa depan, maka kamu ingin dikenal sebagai…",
+    "options": [
+      {"label":"A","text":"Pengusaha sukses","type":"A"},
+      {"label":"B","text":"Ahli atau pakar di bidang tertentu","type":"B"},
+      {"label":"C","text":"Kreator terkenal","type":"C"},
+      {"label":"D","text":"Orang yang membantu banyak orang","type":"D"},
+      {"label":"E","text":"Pembuat teknologi atau inovasi","type":"E"},
+      {"label":"F","text":"Pemimpin atau manajer hebat","type":"F"}
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Jika kamu belajar sesuatu, maka kamu paling menikmati…",
+    "options": [
+      {"label":"A","text":"Cara menghasilkan uang dari skill tersebut","type":"A"},
+      {"label":"B","text":"Memahami konsep secara mendalam","type":"B"},
+      {"label":"C","text":"Mengeksplor kreativitas","type":"C"},
+      {"label":"D","text":"Berinteraksi dengan orang lain","type":"D"},
+      {"label":"E","text":"Praktik langsung membangun sesuatu","type":"E"},
+      {"label":"F","text":"Mengatur dan merancang sistem kerja","type":"F"}
+    ]
+  },
+
+  {
+    "id": 6,
+    "text": "Jika kamu diberi proyek, maka kamu lebih tertarik pada…",
+    "options": [
+      {"label":"A","text":"Potensi keuntungan/proyek bisnis","type":"A"},
+      {"label":"B","text":"Analisis dan riset proyek","type":"B"},
+      {"label":"C","text":"Desain dan konsep kreatif","type":"C"},
+      {"label":"D","text":"Dampak sosial proyek","type":"D"},
+      {"label":"E","text":"Pembuatan teknis produk","type":"E"},
+      {"label":"F","text":"Manajemen dan koordinasi proyek","type":"F"}
+    ]
+  },
+  {
+    "id": 7,
+    "text": "Jika kamu melihat sesuatu yang menarik, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Berpikir ini bisa jadi peluang bisnis","type":"A"},
+      {"label":"B","text":"Bertanya bagaimana ini bekerja","type":"B"},
+      {"label":"C","text":"Terinspirasi untuk membuat versi kreatif","type":"C"},
+      {"label":"D","text":"Memikirkan manfaatnya bagi orang lain","type":"D"},
+      {"label":"E","text":"Ingin mencoba membuatnya","type":"E"},
+      {"label":"F","text":"Memikirkan bagaimana mengorganisasikannya","type":"F"}
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Jika kamu punya skill, maka kamu ingin…",
+    "options": [
+      {"label":"A","text":"Mengubahnya jadi sumber penghasilan","type":"A"},
+      {"label":"B","text":"Menguasainya secara mendalam","type":"B"},
+      {"label":"C","text":"Mengekspresikannya secara kreatif","type":"C"},
+      {"label":"D","text":"Menggunakannya untuk membantu orang","type":"D"},
+      {"label":"E","text":"Menggunakannya untuk membangun sesuatu","type":"E"},
+      {"label":"F","text":"Menggunakannya untuk mengatur sistem/organisasi","type":"F"}
+    ]
+  },
+  {
+    "id": 9,
+    "text": "Jika kamu melihat orang sukses, maka kamu lebih kagum pada…",
+    "options": [
+      {"label":"A","text":"Pengusaha dengan bisnis besar","type":"A"},
+      {"label":"B","text":"Ilmuwan atau analis hebat","type":"B"},
+      {"label":"C","text":"Kreator terkenal","type":"C"},
+      {"label":"D","text":"Tokoh sosial yang berdampak","type":"D"},
+      {"label":"E","text":"Engineer atau developer hebat","type":"E"},
+      {"label":"F","text":"Pemimpin organisasi besar","type":"F"}
+    ]
+  },
+  {
+    "id": 10,
+    "text": "Jika kamu harus memilih satu jalan hidup, maka kamu akan memilih…",
+    "options": [
+      {"label":"A","text":"Membangun bisnis sendiri","type":"A"},
+      {"label":"B","text":"Menjadi ahli di bidang ilmu tertentu","type":"B"},
+      {"label":"C","text":"Menjadi kreator atau seniman","type":"C"},
+      {"label":"D","text":"Membantu dan melayani masyarakat","type":"D"},
+      {"label":"E","text":"Membangun teknologi atau sistem","type":"E"},
+      {"label":"F","text":"Mengelola dan memimpin organisasi","type":"F"}
+    ]
+  },
+
+  {
+    "id": 11,
+    "text": "Jika kamu diberi kesempatan mengikuti kegiatan baru, maka kamu lebih memilih…",
+    "options": [
+      {"label":"A","text":"Workshop bisnis atau investasi","type":"A"},
+      {"label":"B","text":"Seminar riset atau analisis data","type":"B"},
+      {"label":"C","text":"Kelas desain, seni, atau konten kreatif","type":"C"},
+      {"label":"D","text":"Kegiatan sosial atau volunteering","type":"D"},
+      {"label":"E","text":"Workshop coding atau teknologi","type":"E"},
+      {"label":"F","text":"Pelatihan kepemimpinan atau manajemen","type":"F"}
+    ]
+  },
+
+  {
+    "id": 12,
+    "text": "Jika kamu melihat masalah di sekitar, maka kamu cenderung…",
+    "options": [
+      {"label":"A","text":"Melihat peluang untuk dijadikan bisnis","type":"A"},
+      {"label":"B","text":"Menganalisis akar masalahnya","type":"B"},
+      {"label":"C","text":"Mencari ide solusi yang kreatif","type":"C"},
+      {"label":"D","text":"Ingin membantu orang yang terdampak","type":"D"},
+      {"label":"E","text":"Mencoba memperbaikinya secara langsung","type":"E"},
+      {"label":"F","text":"Mengatur langkah penyelesaian secara sistematis","type":"F"}
+    ]
+  },
+
+  {
+    "id": 13,
+    "text": "Jika kamu diberi tanggung jawab besar, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Fokus pada hasil dan keuntungan","type":"A"},
+      {"label":"B","text":"Mengumpulkan data sebelum bertindak","type":"B"},
+      {"label":"C","text":"Mencari pendekatan yang inovatif","type":"C"},
+      {"label":"D","text":"Memastikan semua orang merasa nyaman","type":"D"},
+      {"label":"E","text":"Langsung mengerjakan bagian teknis","type":"E"},
+      {"label":"F","text":"Mengatur tim dan strategi kerja","type":"F"}
+    ]
+  },
+
+  {
+    "id": 14,
+    "text": "Jika kamu sedang bosan, maka kamu biasanya…",
+    "options": [
+      {"label":"A","text":"Mencari ide bisnis baru","type":"A"},
+      {"label":"B","text":"Membaca atau menganalisis sesuatu","type":"B"},
+      {"label":"C","text":"Membuat karya atau konten","type":"C"},
+      {"label":"D","text":"Mengobrol atau membantu orang lain","type":"D"},
+      {"label":"E","text":"Ngoding atau membuat sesuatu","type":"E"},
+      {"label":"F","text":"Merencanakan sesuatu atau mengatur aktivitas","type":"F"}
+    ]
+  },
+
+  {
+    "id": 15,
+    "text": "Jika kamu harus memilih tugas, maka kamu lebih tertarik pada…",
+    "options": [
+      {"label":"A","text":"Tugas yang menghasilkan uang","type":"A"},
+      {"label":"B","text":"Tugas yang menantang secara intelektual","type":"B"},
+      {"label":"C","text":"Tugas yang memberi ruang kreativitas","type":"C"},
+      {"label":"D","text":"Tugas yang melibatkan banyak orang","type":"D"},
+      {"label":"E","text":"Tugas yang bersifat teknis","type":"E"},
+      {"label":"F","text":"Tugas yang melibatkan pengaturan sistem","type":"F"}
+    ]
+  },
+
+  {
+    "id": 16,
+    "text": "Jika kamu berada dalam tekanan, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Tetap fokus pada hasil akhir","type":"A"},
+      {"label":"B","text":"Menganalisis situasi dengan tenang","type":"B"},
+      {"label":"C","text":"Mencari cara unik untuk keluar dari masalah","type":"C"},
+      {"label":"D","text":"Mencari dukungan dari orang lain","type":"D"},
+      {"label":"E","text":"Langsung mencoba memperbaiki keadaan","type":"E"},
+      {"label":"F","text":"Menyusun ulang rencana secara sistematis","type":"F"}
+    ]
+  },
+
+  {
+    "id": 17,
+    "text": "Jika kamu memiliki ide, maka kamu ingin…",
+    "options": [
+      {"label":"A","text":"Mengubahnya menjadi bisnis","type":"A"},
+      {"label":"B","text":"Mengujinya secara logis","type":"B"},
+      {"label":"C","text":"Mengekspresikannya secara kreatif","type":"C"},
+      {"label":"D","text":"Membagikannya untuk membantu orang","type":"D"},
+      {"label":"E","text":"Mewujudkannya dalam bentuk nyata","type":"E"},
+      {"label":"F","text":"Menyusunnya menjadi sistem yang terstruktur","type":"F"}
+    ]
+  },
+
+  {
+    "id": 18,
+    "text": "Jika kamu belajar hal baru, maka kamu lebih suka…",
+    "options": [
+      {"label":"A","text":"Langsung melihat potensi monetisasi","type":"A"},
+      {"label":"B","text":"Memahami teori dan konsepnya","type":"B"},
+      {"label":"C","text":"Bereksperimen secara kreatif","type":"C"},
+      {"label":"D","text":"Belajar bersama orang lain","type":"D"},
+      {"label":"E","text":"Praktik langsung","type":"E"},
+      {"label":"F","text":"Menyusun materi secara terstruktur","type":"F"}
+    ]
+  },
+
+  {
+    "id": 19,
+    "text": "Jika kamu diberi kebebasan memilih karier, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Memilih yang berpotensi menghasilkan besar","type":"A"},
+      {"label":"B","text":"Memilih yang menantang secara intelektual","type":"B"},
+      {"label":"C","text":"Memilih yang memungkinkan kreativitas","type":"C"},
+      {"label":"D","text":"Memilih yang berdampak ke orang lain","type":"D"},
+      {"label":"E","text":"Memilih yang melibatkan teknologi","type":"E"},
+      {"label":"F","text":"Memilih yang melibatkan kepemimpinan","type":"F"}
+    ]
+  },
+
+  {
+    "id": 20,
+    "text": "Jika kamu melihat sebuah produk, maka kamu berpikir…",
+    "options": [
+      {"label":"A","text":"Bagaimana menjual ini?","type":"A"},
+      {"label":"B","text":"Bagaimana cara kerjanya?","type":"B"},
+      {"label":"C","text":"Bagaimana membuat desain lebih menarik?","type":"C"},
+      {"label":"D","text":"Apa manfaatnya bagi orang lain?","type":"D"},
+      {"label":"E","text":"Bagaimana cara membuatnya?","type":"E"},
+      {"label":"F","text":"Bagaimana sistem distribusinya?","type":"F"}
+    ]
+  },
+
+  {
+    "id": 21,
+    "text": "Jika kamu bekerja sendiri, maka kamu lebih fokus pada…",
+    "options": [
+      {"label":"A","text":"Hasil finansial","type":"A"},
+      {"label":"B","text":"Analisis dan pemahaman","type":"B"},
+      {"label":"C","text":"Kreativitas","type":"C"},
+      {"label":"D","text":"Dampak sosial","type":"D"},
+      {"label":"E","text":"Proses teknis","type":"E"},
+      {"label":"F","text":"Sistem kerja","type":"F"}
+    ]
+  },
+
+  {
+    "id": 22,
+    "text": "Jika kamu melihat tren baru, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Memanfaatkannya untuk bisnis","type":"A"},
+      {"label":"B","text":"Menganalisis penyebab tren","type":"B"},
+      {"label":"C","text":"Membuat konten terkait tren","type":"C"},
+      {"label":"D","text":"Memikirkan dampaknya ke masyarakat","type":"D"},
+      {"label":"E","text":"Mencoba membuat versi sendiri","type":"E"},
+      {"label":"F","text":"Mengatur strategi pemanfaatannya","type":"F"}
+    ]
+  },
+
+  {
+    "id": 23,
+    "text": "Jika kamu menghadiri acara, maka kamu lebih tertarik pada…",
+    "options": [
+      {"label":"A","text":"Peluang networking bisnis","type":"A"},
+      {"label":"B","text":"Diskusi intelektual","type":"B"},
+      {"label":"C","text":"Aktivitas kreatif","type":"C"},
+      {"label":"D","text":"Interaksi sosial","type":"D"},
+      {"label":"E","text":"Demonstrasi teknologi","type":"E"},
+      {"label":"F","text":"Sistem organisasi acara","type":"F"}
+    ]
+  },
+
+  {
+    "id": 24,
+    "text": "Jika kamu diberi target, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Mengejar hasil maksimal","type":"A"},
+      {"label":"B","text":"Menganalisis strategi terbaik","type":"B"},
+      {"label":"C","text":"Mencari cara kreatif mencapainya","type":"C"},
+      {"label":"D","text":"Mengajak orang lain berkolaborasi","type":"D"},
+      {"label":"E","text":"Langsung eksekusi","type":"E"},
+      {"label":"F","text":"Membuat perencanaan detail","type":"F"}
+    ]
+  },
+
+  {
+    "id": 25,
+    "text": "Jika kamu melihat kegagalan, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Mencari peluang baru","type":"A"},
+      {"label":"B","text":"Menganalisis kesalahan","type":"B"},
+      {"label":"C","text":"Mencari pendekatan baru","type":"C"},
+      {"label":"D","text":"Memikirkan dampaknya ke orang lain","type":"D"},
+      {"label":"E","text":"Mencoba lagi secara teknis","type":"E"},
+      {"label":"F","text":"Menyusun ulang strategi","type":"F"}
+    ]
+  },
+
+  {
+    "id": 26,
+    "text": "Jika kamu punya waktu belajar, maka kamu memilih…",
+    "options": [
+      {"label":"A","text":"Bisnis dan investasi","type":"A"},
+      {"label":"B","text":"Sains dan analisis","type":"B"},
+      {"label":"C","text":"Seni dan desain","type":"C"},
+      {"label":"D","text":"Psikologi atau sosial","type":"D"},
+      {"label":"E","text":"Teknologi dan sistem","type":"E"},
+      {"label":"F","text":"Manajemen dan organisasi","type":"F"}
+    ]
+  },
+
+  {
+    "id": 27,
+    "text": "Jika kamu diberi kebebasan proyek, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Membuat bisnis","type":"A"},
+      {"label":"B","text":"Melakukan riset","type":"B"},
+      {"label":"C","text":"Membuat karya","type":"C"},
+      {"label":"D","text":"Membantu komunitas","type":"D"},
+      {"label":"E","text":"Membuat sistem","type":"E"},
+      {"label":"F","text":"Mengatur tim","type":"F"}
+    ]
+  },
+
+  {
+    "id": 28,
+    "text": "Jika kamu melihat peluang, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Langsung eksekusi bisnis","type":"A"},
+      {"label":"B","text":"Menganalisis terlebih dahulu","type":"B"},
+      {"label":"C","text":"Membuat ide kreatif","type":"C"},
+      {"label":"D","text":"Mengajak orang lain","type":"D"},
+      {"label":"E","text":"Membangun solusi teknis","type":"E"},
+      {"label":"F","text":"Mengatur strategi","type":"F"}
+    ]
+  },
+
+  {
+    "id": 29,
+    "text": "Jika kamu harus memilih aktivitas utama, maka kamu akan…",
+    "options": [
+      {"label":"A","text":"Berjualan atau bisnis","type":"A"},
+      {"label":"B","text":"Meneliti atau menganalisis","type":"B"},
+      {"label":"C","text":"Berkarya atau mendesain","type":"C"},
+      {"label":"D","text":"Bersosialisasi atau membantu","type":"D"},
+      {"label":"E","text":"Membangun sistem","type":"E"},
+      {"label":"F","text":"Mengelola organisasi","type":"F"}
+    ]
+  },
+
+  {
+    "id": 30,
+    "text": "Jika kamu ingin berkembang, maka kamu fokus pada…",
+    "options": [
+      {"label":"A","text":"Penghasilan","type":"A"},
+      {"label":"B","text":"Pengetahuan","type":"B"},
+      {"label":"C","text":"Kreativitas","type":"C"},
+      {"label":"D","text":"Hubungan sosial","type":"D"},
+      {"label":"E","text":"Keterampilan teknis","type":"E"},
+      {"label":"F","text":"Kemampuan manajemen","type":"F"}
+    ]
+  }
+]
